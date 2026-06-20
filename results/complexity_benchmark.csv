@@ -1,0 +1,15 @@
+model,seq_len,batch_size,forward_time_mean_ms,forward_time_std_ms,peak_cuda_memory_mb,parameter_count,theoretical_complexity_label,status,uses_real_mamba,device,amp_enabled,amp_dtype,model_name,runtime_ms,mamba_param_count,transformer_param_count,param_diff_abs,param_diff_pct,param_tolerance_pct,parameter_audit_passed,benchmark_valid_for_claims
+Mamba,24,8,3.1224176049232484,0.10267243071596678,10.8466796875,246753,O(N),ok,True,cuda,False,float16,Mamba,3.1224176049232484,246753,257253,10500,4.081585,5.000000,True,True
+Transformer,24,8,1.7249887883663177,0.2699162195869063,10.80029296875,257253,O(N^2),ok,False,cuda,False,float16,Transformer,1.7249887883663177,246753,257253,10500,4.081585,5.000000,True,True
+Mamba,48,8,3.0891,0.1026,11.5078,246753,O(N),ok,True,cuda,False,float16,Mamba,3.0891,246753,257253,10500,4.081585,5.000000,True,True
+Transformer,48,8,1.4902,0.0943,11.4829,257253,O(N^2),ok,False,cuda,False,float16,Transformer,1.4902,246753,257253,10500,4.081585,5.000000,True,True
+Mamba,96,8,3.1330,0.1485,12.8306,246753,O(N),ok,True,cuda,False,float16,Mamba,3.1330,246753,257253,10500,4.081585,5.000000,True,True
+Transformer,96,8,1.4961,0.0700,13.0942,257253,O(N^2),ok,False,cuda,False,float16,Transformer,1.4961,246753,257253,10500,4.081585,5.000000,True,True
+Mamba,192,8,3.1381,0.2324,15.4761,246753,O(N),ok,True,cuda,False,float16,Mamba,3.1381,246753,257253,10500,4.081585,5.000000,True,True
+Transformer,192,8,1.5986,0.0217,18.3208,257253,O(N^2),ok,False,cuda,False,float16,Transformer,1.5986,246753,257253,10500,4.081585,5.000000,True,True
+Mamba,384,8,3.5137,0.7089,20.9233,246753,O(N),ok,True,cuda,False,float16,Mamba,3.5137,246753,257253,10500,4.081585,5.000000,True,True
+Transformer,384,8,3.2611,0.1343,35.5239,257253,O(N^2),ok,False,cuda,False,float16,Transformer,3.2611,246753,257253,10500,4.081585,5.000000,True,True
+Mamba,768,8,3.3321,0.3857,31.5054,246753,O(N),ok,True,cuda,False,float16,Mamba,3.3321,246753,257253,10500,4.081585,5.000000,True,True
+Transformer,768,8,8.1620,0.0896,96.9302,257253,O(N^2),ok,False,cuda,False,float16,Transformer,8.1620,246753,257253,10500,4.081585,5.000000,True,True
+Mamba,1024,8,4.4845,0.9901,38.4038,246753,O(N),ok,True,cuda,False,float16,Mamba,4.4845,246753,257253,10500,4.081585,5.000000,True,True
+Transformer,1024,8,13.2353,0.1313,157.8677,257253,O(N^2),ok,False,cuda,False,float16,Transformer,13.2353,246753,257253,10500,4.081585,5.000000,True,True

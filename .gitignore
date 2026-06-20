@@ -1,0 +1,56 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+env/
+
+# Datasets and generated experiment artifacts
+data/raw/
+data/processed/*
+!data/processed/open_meteo_weather_prepared.csv
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
+
+# Generated reports and temporary files
+*.log
+*.aux
+*.out
+*.toc
+*.synctex.gz
+tmp/
+temp/
+*.tmp
+*.bak
+*.zip
+*.rar
+*.7z
+
+# IDE and OS metadata
+.idea/
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Instructor-requested presentation assets are not part of the code/report repository
+figures/poster_*.png
